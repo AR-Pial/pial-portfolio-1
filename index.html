@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AR Pial — Fullstack Developer & DevOps</title>
+
+  <style>
+    :root{
+      --bg1: #0f172a;
+      --bg2: #0f486b;
+      --card: rgba(255,255,255,0.06);
+      --accent: #7c3aed;
+      --muted: rgba(255,255,255,0.7);
+      --glass: rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(124,58,237,0.12), transparent 8%),
+                  linear-gradient(135deg,var(--bg1),var(--bg2));
+      color:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+    .container{
+      width:100%;
+      max-width:980px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:18px;
+      box-shadow: 0 10px 40px rgba(2,6,23,0.6);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255,255,255,0.04);
+    }
+    .hero{padding:48px 44px;}
+    .kicker{
+      display:inline-block;
+      padding:6px 12px;
+      border-radius:999px;
+      background: linear-gradient(90deg, rgba(124,58,237,0.16), rgba(16,185,129,0.06));
+      color:var(--muted);
+      font-weight:600;
+      font-size:13px;
+      margin-bottom:18px;
+    }
+    h1{margin:0 0 12px;font-size:34px;line-height:1.02;}
+    p.lead{margin:0 0 22px;color:var(--muted);font-size:15px;max-width:70ch;}
+    .techs{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;}
+    .chip{
+      background: var(--glass);
+      border:1px solid rgba(255,255,255,0.03);
+      padding:8px 12px;
+      border-radius:999px;
+      font-weight:600;
+      font-size:13px;
+      color:#fff;
+      transition:transform .16s ease, box-shadow .16s;
+      cursor:default;
+    }
+    .chip:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(12,12,40,0.5)}
+    .cta-row{margin-top:26px;display:flex;gap:12px;align-items:center;}
+    .btn{
+      background: linear-gradient(90deg,var(--accent), #06b6d4);
+      color:#fff;
+      padding:10px 16px;
+      border-radius:12px;
+      font-weight:700;
+      text-decoration:none;
+      box-shadow:0 8px 28px rgba(12,12,40,0.45);
+    }
+    .btn.secondary{
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.06);
+      color:var(--muted);
+      font-weight:600;
+      padding:10px 14px;
+    }
+    .card{
+      padding:28px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-left:1px solid rgba(255,255,255,0.03);
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      align-items:center;
+      justify-content:center;
+    }
+    .avatar{
+      width:112px;height:112px;border-radius:18px;
+      background:linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      display:flex;align-items:center;justify-content:center;
+      font-size:34px;font-weight:900;box-shadow:0 6px 18px rgba(2,6,23,0.6);
+    }
+    .meta h3{margin:0;font-size:18px}
+    .meta p{margin:4px 0 0;color:var(--muted);font-size:13px}
+    .small-list{width:100%;display:flex;gap:10px;flex-direction:column;margin-top:8px;}
+    .small-item{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:8px 12px;border-radius:12px;
+      background: rgba(255,255,255,0.02);
+      border:1px solid rgba(255,255,255,0.02);
+      font-size:14px;color:var(--muted);
+    }
+    footer{
+      width:100%;padding:18px 24px;text-align:center;
+      font-size:13px;color: rgba(255,255,255,0.55);
+      border-top:1px solid rgba(255,255,255,0.02);
+    }
+    @media (max-width:880px){
+      .container{grid-template-columns:1fr;border-radius:12px}
+      .card{order:-1;border-left:none;border-top:1px solid rgba(255,255,255,0.03)}
+      .hero{padding:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <div class="hero">
+      <span class="kicker">AR Pial — Fullstack & DevOps</span>
+      <h1>Building elegant apps & solid infrastructure</h1>
+      <p class="lead">I’m AR Pial — a full-stack developer and DevOps practitioner. I build reliable web apps using <strong>Python (Django, FastAPI)</strong>, <strong>Laravel</strong>, and modern frontend stacks like <strong>Vue.js</strong>. I also design deployment, CI/CD and server automation for production.</p>
+
+      <div class="techs">
+        <div class="chip">🐍 Python</div>
+        <div class="chip">⚙️ Django</div>
+        <div class="chip">🚀 FastAPI</div>
+        <div class="chip">🌐 Laravel</div>
+        <div class="chip">🖥️ Vue.js</div>
+        <div class="chip">☁️ DevOps</div>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn" href="/fastapi-books/">See API →</a>
+        <a class="btn secondary" href="mailto:arpial500@gmail.com">Contact</a>
+      </div>
+    </div>
+
+    <aside class="card">
+      <div class="avatar">AP</div>
+      <div class="meta" style="text-align:center">
+        <h3>AR Pial</h3>
+        <p>Fullstack Developer · DevOps</p>
+      </div>
+
+      <div class="small-list">
+        <div class="small-item"><span>Location</span><strong>Bangladesh</strong></div>
+        <div class="small-item"><span>Experience</span><strong>Pro</strong></div>
+        <div class="small-item"><span>Stack</span><strong>Python · Vue · Docker</strong></div>
+      </div>
+    </aside>
+
+    <footer>
+      © <span id="year"></span> AR Pial
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
